@@ -1,0 +1,8 @@
+/node_modules
+.env.development.local
+mongo.env
+filesystem.env
+direct.env
+.env
+.env copy
+!.gitkeep
